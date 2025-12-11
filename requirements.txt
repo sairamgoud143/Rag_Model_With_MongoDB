@@ -1,0 +1,4 @@
+pymango
+langchain
+langchain_community
+pypdf
